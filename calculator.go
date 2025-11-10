@@ -9,7 +9,7 @@ import (
 )
 
 func main() {
-	fmt.Println("Hi Abhishek.Veeramalla, I am a calculator app ....")
+	fmt.Println("Hi Moswin Jebaraj, I am a calculator app ....")
 
 	for {
 		// Read input from the user
@@ -64,4 +64,5 @@ func main() {
 		fmt.Printf("Result: %d\n", result)
 	}
 }
+
 
